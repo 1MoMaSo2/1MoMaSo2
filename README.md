@@ -83,18 +83,7 @@ A digital space where code meets creativity.
 ### 🧰 Development Tools
 
 ![](https://skillicons.dev/icons?i=phpstorm,vscode)
-![](https://ziadoua.github.io/m3-Markdown-Badges/badges/Docker/docker1.svg)
-![](https://ziadoua.github.io/m3-Markdown-Badges/badges/npm/npm1.svg)
-![](https://ziadoua.github.io/m3-Markdown-Badges/badges/Postman/postman1.svg)
 ![Composer](https://img.shields.io/badge/Composer-885630?style=for-the-badge&logo=composer&logoColor=white)
-
-<sub>────────────────────────────────────────────────────────────────────────</sub>
-
-### 📋 Project Management
-
-![](https://ziadoua.github.io/m3-Markdown-Badges/badges/Trello/trello1.svg)
-![](https://ziadoua.github.io/m3-Markdown-Badges/badges/Notion/notion1.svg)
-![](https://ziadoua.github.io/m3-Markdown-Badges/badges/Markdown/markdown1.svg)
 
 <sub>────────────────────────────────────────────────────────────────────────</sub>
 
